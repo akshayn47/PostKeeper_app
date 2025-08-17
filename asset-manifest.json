@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PostKeeper_app/static/css/main.71fd976e.css",
+    "main.js": "/PostKeeper_app/static/js/main.c0123b0e.js",
+    "index.html": "/PostKeeper_app/index.html",
+    "main.71fd976e.css.map": "/PostKeeper_app/static/css/main.71fd976e.css.map",
+    "main.c0123b0e.js.map": "/PostKeeper_app/static/js/main.c0123b0e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.71fd976e.css",
+    "static/js/main.c0123b0e.js"
+  ]
+}
